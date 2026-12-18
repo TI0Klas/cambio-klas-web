@@ -1,6 +1,6 @@
 {
-  "updated_at": "Thu, 17 Dec 2026 14:00:01 +0000",
-  "fetched_on": "2026-12-17",
+  "updated_at": "Fri, 18 Dec 2026 14:00:01 +0000",
+  "fetched_on": "2026-12-18",
   "source": "ExchangeRate-API standard endpoint (BRL)",
   "base_currency": "BRL",
   "brl_rate": 1.0,
@@ -8,116 +8,116 @@
     {
       "code": "USD",
       "name": "Dólar Americano (USD)",
-      "base_rate": 0.17360302,
+      "base_rate": 0.17599018,
       "spread": 0.0321101,
-      "market_brl": 5.760268,
-      "rate": 5.945231,
-      "brl_per_unit": 5.945231
+      "market_brl": 5.682135,
+      "rate": 5.864589,
+      "brl_per_unit": 5.864589
     },
     {
       "code": "EUR",
       "name": "Euro (EUR)",
-      "base_rate": 0.16226199,
+      "base_rate": 0.16387845,
       "spread": 0.03414048,
-      "market_brl": 6.162873,
-      "rate": 6.373276,
-      "brl_per_unit": 6.373276
+      "market_brl": 6.102084,
+      "rate": 6.310412,
+      "brl_per_unit": 6.310412
     },
     {
       "code": "GBP",
       "name": "Libra Esterlina (GBP)",
-      "base_rate": 0.1359653,
+      "base_rate": 0.13760362,
       "spread": 0.03463,
-      "market_brl": 7.354818,
-      "rate": 7.609515,
-      "brl_per_unit": 7.609515
+      "market_brl": 7.267251,
+      "rate": 7.518916,
+      "brl_per_unit": 7.518916
     },
     {
       "code": "JPY",
       "name": "Iene Japonês (JPY)",
-      "base_rate": 28.15138276,
+      "base_rate": 28.37911672,
       "spread": 0.03463,
-      "market_brl": 0.035522,
-      "rate": 0.036752,
-      "brl_per_unit": 0.036752
+      "market_brl": 0.035237,
+      "rate": 0.036457,
+      "brl_per_unit": 0.036457
     },
     {
       "code": "CNY",
       "name": "Yuan Chinês (CNY)",
-      "base_rate": 1.1638,
+      "base_rate": 1.1841,
       "spread": 0.03463,
-      "market_brl": 0.859254,
-      "rate": 0.88901,
-      "brl_per_unit": 0.88901
+      "market_brl": 0.844523,
+      "rate": 0.873769,
+      "brl_per_unit": 0.873769
     },
     {
       "code": "AUD",
       "name": "Dólar Australiano (AUD)",
-      "base_rate": 0.2711671,
+      "base_rate": 0.2725112,
       "spread": 0.03463,
-      "market_brl": 3.687763,
-      "rate": 3.81547,
-      "brl_per_unit": 3.81547
+      "market_brl": 3.669574,
+      "rate": 3.796651,
+      "brl_per_unit": 3.796651
     },
     {
       "code": "CAD",
       "name": "Dólar Canadense (CAD)",
-      "base_rate": 0.25090838,
+      "base_rate": 0.25414704,
       "spread": 0.03463,
-      "market_brl": 3.985519,
-      "rate": 4.123537,
-      "brl_per_unit": 4.123537
+      "market_brl": 3.93473,
+      "rate": 4.07099,
+      "brl_per_unit": 4.07099
     },
     {
       "code": "CHF",
       "name": "Franco Suíço (CHF)",
-      "base_rate": 0.15131836,
+      "base_rate": 0.1525351,
       "spread": 0.03463,
-      "market_brl": 6.608583,
-      "rate": 6.837439,
-      "brl_per_unit": 6.837439
+      "market_brl": 6.555868,
+      "rate": 6.782898,
+      "brl_per_unit": 6.782898
     },
     {
       "code": "HKD",
       "name": "Dólar de Hong Kong (HKD)",
-      "base_rate": 1.36008473,
+      "base_rate": 1.37941041,
       "spread": 0.03463,
-      "market_brl": 0.735248,
-      "rate": 0.76071,
-      "brl_per_unit": 0.76071
+      "market_brl": 0.724947,
+      "rate": 0.750052,
+      "brl_per_unit": 0.750052
     },
     {
       "code": "SGD",
       "name": "Dólar de Singapura (SGD)",
-      "base_rate": 0.22620151,
+      "base_rate": 0.22917824,
       "spread": 0.03463,
-      "market_brl": 4.420837,
-      "rate": 4.573931,
-      "brl_per_unit": 4.573931
+      "market_brl": 4.363416,
+      "rate": 4.514521,
+      "brl_per_unit": 4.514521
     },
     {
       "code": "AED",
       "name": "Dirham Árabe (AED)",
-      "base_rate": 0.63754844,
+      "base_rate": 0.64630938,
       "spread": 0.03463,
-      "market_brl": 1.568508,
-      "rate": 1.622826,
-      "brl_per_unit": 1.622826
+      "market_brl": 1.547247,
+      "rate": 1.600828,
+      "brl_per_unit": 1.600828
     },
     {
       "code": "ZAR",
       "name": "Rand Sul-africano (ZAR)",
-      "base_rate": 3.07278412,
+      "base_rate": 3.11566097,
       "spread": 0.03463,
-      "market_brl": 0.325438,
-      "rate": 0.336708,
-      "brl_per_unit": 0.336708
+      "market_brl": 0.320959,
+      "rate": 0.332074,
+      "brl_per_unit": 0.332074
     }
   ],
   "error": null,
   "spread_applied": true,
-  "attempted_on": "2026-12-17",
-  "fetched_at": "2026-12-17T14:30:25+00:00",
-  "call_count_date": "2026-12-17",
+  "attempted_on": "2026-12-18",
+  "fetched_at": "2026-12-18T14:30:32+00:00",
+  "call_count_date": "2026-12-18",
   "daily_call_count": 1
 }
