@@ -1,6 +1,6 @@
 {
-  "updated_at": "Thu, 31 Dec 2026 14:00:01 +0000",
-  "fetched_on": "2026-12-31",
+  "updated_at": "Fri, 01 Jan 2027 14:00:01 +0000",
+  "fetched_on": "2027-01-01",
   "source": "ExchangeRate-API standard endpoint (BRL)",
   "base_currency": "BRL",
   "brl_rate": 1.0,
@@ -8,38 +8,38 @@
     {
       "code": "USD",
       "name": "Dólar Americano (USD)",
-      "base_rate": 0.17501929,
+      "base_rate": 0.17490553,
       "spread": 0.0321101,
-      "market_brl": 5.713656,
-      "rate": 5.897122,
-      "brl_per_unit": 5.897122
+      "market_brl": 5.717372,
+      "rate": 5.900958,
+      "brl_per_unit": 5.900958
     },
     {
       "code": "EUR",
       "name": "Euro (EUR)",
-      "base_rate": 0.1652602,
+      "base_rate": 0.1653217,
       "spread": 0.03414048,
-      "market_brl": 6.051064,
-      "rate": 6.25765,
-      "brl_per_unit": 6.25765
+      "market_brl": 6.048813,
+      "rate": 6.255322,
+      "brl_per_unit": 6.255322
     },
     {
       "code": "GBP",
       "name": "Libra Esterlina (GBP)",
-      "base_rate": 0.13770154,
+      "base_rate": 0.13778804,
       "spread": 0.03463,
-      "market_brl": 7.262083,
-      "rate": 7.513569,
-      "brl_per_unit": 7.513569
+      "market_brl": 7.257524,
+      "rate": 7.508852,
+      "brl_per_unit": 7.508852
     },
     {
       "code": "JPY",
       "name": "Iene Japonês (JPY)",
-      "base_rate": 28.44622288,
+      "base_rate": 28.44162826,
       "spread": 0.03463,
-      "market_brl": 0.035154,
-      "rate": 0.036371,
-      "brl_per_unit": 0.036371
+      "market_brl": 0.03516,
+      "rate": 0.036377,
+      "brl_per_unit": 0.036377
     },
     {
       "code": "CNY",
@@ -53,71 +53,71 @@
     {
       "code": "AUD",
       "name": "Dólar Australiano (AUD)",
-      "base_rate": 0.26997001,
+      "base_rate": 0.26980394,
       "spread": 0.03463,
-      "market_brl": 3.704115,
-      "rate": 3.832389,
-      "brl_per_unit": 3.832389
+      "market_brl": 3.706395,
+      "rate": 3.834748,
+      "brl_per_unit": 3.834748
     },
     {
       "code": "CAD",
       "name": "Dólar Canadense (CAD)",
-      "base_rate": 0.25251729,
+      "base_rate": 0.25253013,
       "spread": 0.03463,
-      "market_brl": 3.960125,
-      "rate": 4.097264,
-      "brl_per_unit": 4.097264
+      "market_brl": 3.959924,
+      "rate": 4.097056,
+      "brl_per_unit": 4.097056
     },
     {
       "code": "CHF",
       "name": "Franco Suíço (CHF)",
-      "base_rate": 0.15232868,
+      "base_rate": 0.15233592,
       "spread": 0.03463,
-      "market_brl": 6.564752,
-      "rate": 6.792089,
-      "brl_per_unit": 6.792089
+      "market_brl": 6.56444,
+      "rate": 6.791767,
+      "brl_per_unit": 6.791767
     },
     {
       "code": "HKD",
       "name": "Dólar de Hong Kong (HKD)",
-      "base_rate": 1.3722992,
+      "base_rate": 1.37173083,
       "spread": 0.03463,
-      "market_brl": 0.728704,
-      "rate": 0.753939,
-      "brl_per_unit": 0.753939
+      "market_brl": 0.729006,
+      "rate": 0.754251,
+      "brl_per_unit": 0.754251
     },
     {
       "code": "SGD",
       "name": "Dólar de Singapura (SGD)",
-      "base_rate": 0.2279508,
+      "base_rate": 0.22794269,
       "spread": 0.03463,
-      "market_brl": 4.386912,
-      "rate": 4.53883,
-      "brl_per_unit": 4.53883
+      "market_brl": 4.387068,
+      "rate": 4.538992,
+      "brl_per_unit": 4.538992
     },
     {
       "code": "AED",
       "name": "Dirham Árabe (AED)",
-      "base_rate": 0.64337105,
+      "base_rate": 0.64234057,
       "spread": 0.03463,
-      "market_brl": 1.554313,
-      "rate": 1.608139,
-      "brl_per_unit": 1.608139
+      "market_brl": 1.556807,
+      "rate": 1.610719,
+      "brl_per_unit": 1.610719
     },
     {
       "code": "ZAR",
       "name": "Rand Sul-africano (ZAR)",
-      "base_rate": 3.15495631,
+      "base_rate": 3.15762067,
       "spread": 0.03463,
-      "market_brl": 0.316962,
-      "rate": 0.327938,
-      "brl_per_unit": 0.327938
+      "market_brl": 0.316694,
+      "rate": 0.327661,
+      "brl_per_unit": 0.327661
     }
   ],
   "error": null,
   "spread_applied": true,
-  "attempted_on": "2026-12-31",
-  "fetched_at": "2026-12-31T14:30:28+00:00",
-  "call_count_date": "2026-12-31",
+  "attempted_on": "2027-01-01",
+  "fetched_at": "2027-01-01T14:30:25+00:00",
+  "call_count_date": "2027-01-01",
   "daily_call_count": 1
 }
